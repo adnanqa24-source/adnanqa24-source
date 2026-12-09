@@ -14,7 +14,7 @@ I build Playwright frameworks, API checks and AI evaluation workflows that help 
 
 I came to software quality through Computational Physics. Working with numerical models and image classification taught me to examine assumptions, design repeatable checks and look closely at results that seem plausible. I bring that approach to software by asking which failure would matter most, what evidence would reveal it and how the team can act on that evidence.
 
-Over 2+ years across 12+ products in telecom, healthcare, education, fintech, e-commerce, agriculture and AI, my work has grown from functional testing to framework design, API coverage, CI infrastructure and release verification. I still use exploratory testing to understand unfamiliar flows and find edge cases. I automate checks that need to run repeatedly, and I treat fixtures, test data and reports as parts of the engineering system.
+Over 2+ years across 12+ products in telecom, healthcare, education, fintech, e-commerce, agriculture and AI, my work has grown from functional testing to framework design, API coverage, CI infrastructure and release verification. I still use exploratory testing to understand unfamiliar flows and find edge cases.
 
 ## Engineering outcomes
 
@@ -25,12 +25,6 @@ Over 2+ years across 12+ products in telecom, healthcare, education, fintech, e-
 | **Core validation in 90 minutes** | Reduced core regression validation from about one working day of manual testing, creating more time for exploratory, negative and edge-case testing. |
 | **5,000+ Migration Records Tested** | Compared telecom plans and data buckets before and after migration using repeatable Playwright checks and AI-assisted mismatch summaries. |
 | **5–10 minutes of review per test** | Replaced 45–75 minutes of authoring with a recording-to-test workflow. Targeted context retrieval cut AI token use by approximately 67%, and user-flow coverage expanded approximately threefold. |
-
-## How I design automation
-
-<img src="assets/automation-workflow.svg" width="900" alt="Reusable page objects, fixtures and test data feed Playwright. Jenkins runs workers and shards and produces Allure reports and stakeholder notifications.">
-
-Page objects hold UI interactions, while fixtures handle setup and test data. I use environment and priority parameters to let teams run the coverage they need. Allure reports and notifications make the result available to the people deciding whether a release is ready.
 
 ## Selected contributions
 
