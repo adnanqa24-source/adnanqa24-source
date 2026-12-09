@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 285" role="img" aria-labelledby="title desc">
+  <title id="title">Adnan Umer</title>
+  <desc id="desc">Quality engineering, automation and AI evaluation</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0b2926"/>
+      <stop offset="1" stop-color="#14413a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#77ac9c" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="960" height="285" rx="20"/></clipPath>
+  </defs>
+  <rect width="960" height="285" rx="20" fill="url(#background)"/>
+  <g clip-path="url(#bounds)">
+    <path d="M542 0H960V285H642Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#72a99a" stroke-width="1.3">
+      <circle cx="762" cy="142" r="94"/>
+      <circle cx="762" cy="142" r="64"/>
+      <ellipse cx="762" cy="142" rx="126" ry="45" transform="rotate(-32 762 142)"/>
+      <ellipse cx="762" cy="142" rx="126" ry="45" transform="rotate(32 762 142)"/>
+      <path d="M762 24V259M637 142H889" stroke-dasharray="4 5"/>
+    </g>
+    <g fill="#d9eeac"><circle cx="762" cy="142" r="7"/><circle cx="840" cy="90" r="5"/><circle cx="685" cy="195" r="5"/><circle cx="824" cy="153" r="4"/></g>
+  </g>
+  <path d="M52 48H102" stroke="#d9eeac" stroke-width="3"/>
+  <text x="52" y="151" fill="#fffaf0" font-size="82" font-family="Georgia, serif">Adnan Umer</text>
+  <text x="55" y="201" fill="#d9eeac" font-size="24" font-family="system-ui, sans-serif">Quality engineering · Automation · AI evaluation</text>
+  <text x="55" y="241" fill="#d9e7dc" font-size="18" font-family="system-ui, sans-serif">Lahore, Pakistan</text>
+</svg>

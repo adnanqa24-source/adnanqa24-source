@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+  <title id="title">Playwright suite and Jenkins delivery workflow</title>
+  <desc id="desc">Page objects and fixtures feed the Playwright suite. Jenkins runs the suite by environment and priority across workers and shards, then publishes Allure reports and sends notifications.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#33594f"/>
+    </marker>
+  </defs>
+  <rect width="900" height="395" rx="20" fill="#eef4ec"/>
+  <g fill="none" stroke="#33594f" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M203 101V130H405V155"/>
+    <path d="M697 101V130H495V155"/>
+    <path d="M450 217V253"/>
+    <path d="M405 312V329H203V347"/>
+    <path d="M495 312V329H697V347"/>
+  </g>
+  <g fill="#17453c">
+    <rect x="62" y="42" width="282" height="59" rx="10"/>
+    <rect x="556" y="42" width="282" height="59" rx="10"/>
+    <rect x="305" y="157" width="290" height="60" rx="10"/>
+    <rect x="270" y="255" width="360" height="57" rx="10"/>
+  </g>
+  <g fill="#fffaf0" font-family="system-ui, sans-serif" text-anchor="middle" font-size="23" font-weight="650">
+    <text x="203" y="79">Reusable page objects</text>
+    <text x="697" y="79">Fixtures and test data</text>
+    <text x="450" y="194">Playwright / TypeScript</text>
+    <text x="450" y="291">Jenkins · workers and shards</text>
+  </g>
+  <g fill="#17453c" font-family="system-ui, sans-serif" text-anchor="middle" font-size="21" font-weight="650">
+    <text x="203" y="376">Allure reports</text>
+    <text x="697" y="376">Stakeholder notifications</text>
+  </g>
+</svg>
